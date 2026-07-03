@@ -1,0 +1,617 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* ============================================================
+   ATaaS — 紫色 AI 科技主题
+   ============================================================ */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ============================================================
+   Light Mode — 浅色主题
+   ============================================================ */
+:root {
+  /* --- 品牌紫色主色调 --- */
+  --ifm-color-primary: #7C3AED;
+  --ifm-color-primary-dark: #6D28D9;
+  --ifm-color-primary-darker: #5B21B6;
+  --ifm-color-primary-darkest: #4C1D95;
+  --ifm-color-primary-light: #8B5CF6;
+  --ifm-color-primary-lighter: #A78BFA;
+  --ifm-color-primary-lightest: #C4B5FD;
+
+  /* --- 对比色变量 --- */
+  --ifm-color-primary-contrast-background: #F5F3FF;
+  --ifm-color-primary-contrast-foreground: #4C1D95;
+
+  /* --- 次要色（紫罗兰） --- */
+  --ifm-color-secondary: #F5F3FF;
+  --ifm-color-secondary-dark: #EDE9FE;
+  --ifm-color-secondary-darker: #DDD6FE;
+  --ifm-color-secondary-darkest: #C4B5FD;
+  --ifm-color-secondary-light: #FAF8FF;
+  --ifm-color-secondary-lighter: #FCFAFF;
+  --ifm-color-secondary-lightest: #FFFFFF;
+
+  /* --- 语义色 --- */
+  --ifm-color-success: #10B981;
+  --ifm-color-info: #6366F1;
+  --ifm-color-warning: #F59E0B;
+  --ifm-color-danger: #EF4444;
+
+  /* --- 背景与表面 --- */
+  --ifm-background-color: #FAFAFE;
+  --ifm-background-surface-color: #FFFFFF;
+  --ifm-code-background: #F5F3FF;
+  --ifm-code-font-size: 90%;
+
+  /* --- 导航栏 --- */
+  --ifm-navbar-background-color: rgba(255, 255, 255, 0.92);
+  --ifm-navbar-shadow: 0 1px 3px rgba(124, 58, 237, 0.08);
+
+  /* --- 页脚 --- */
+  --ifm-footer-background-color: #0F0A1A;
+  --ifm-footer-color: rgba(255, 255, 255, 0.8);
+  --ifm-footer-link-color: rgba(255, 255, 255, 0.6);
+  --ifm-footer-link-hover-color: #A78BFA;
+  --ifm-footer-title-color: #DDD6FE;
+
+  /* --- 文字 --- */
+  --ifm-heading-color: #1E0A3C;
+  --ifm-hero-text-color: #FFFFFF;
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', 'SF Mono', SFMono-Regular, ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.65;
+  --ifm-heading-font-weight: 600;
+  --ifm-font-weight-semibold: 600;
+
+  /* --- 链接 --- */
+  --ifm-link-color: #7C3AED;
+  --ifm-link-hover-color: #6D28D9;
+  --ifm-link-decoration: none;
+
+  /* --- 代码高亮 --- */
+  --docusaurus-highlighted-code-line-bg: rgba(124, 58, 237, 0.10);
+  --ifm-code-padding-vertical: 0.15rem;
+  --ifm-code-padding-horizontal: 0.4rem;
+
+  /* --- 卡片与面板 --- */
+  --ifm-card-background-color: #FFFFFF;
+  --ifm-card-border-radius: 12px;
+  --ifm-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(124, 58, 237, 0.06);
+
+  /* --- 表格 --- */
+  --ifm-table-border-color: #E4E0F0;
+  --ifm-table-stripe-background: #F8F6FF;
+
+  /* --- 按钮 --- */
+  --ifm-button-border-radius: 8px;
+  --ifm-button-padding-vertical: 0.5rem;
+  --ifm-button-padding-horizontal: 1.25rem;
+  --ifm-button-font-weight: 500;
+
+  /* --- 边栏 --- */
+  --ifm-sidebar-border-color: rgba(124, 58, 237, 0.08);
+  --ifm-toc-border-color: rgba(124, 58, 237, 0.08);
+  --ifm-menu-color-active: #7C3AED;
+  --ifm-menu-color-background-active: rgba(124, 58, 237, 0.08);
+  --ifm-menu-color-background-hover: rgba(124, 58, 237, 0.04);
+
+  /* --- 提示框(besides) --- */
+  --ifm-alert-border-radius: 10px;
+  --ifm-alert-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+
+  /* --- 徽章 --- */
+  --ifm-badge-border-radius: 6px;
+  --ifm-badge-padding-vertical: 0.15rem;
+  --ifm-badge-padding-horizontal: 0.6rem;
+
+  /* --- 面包屑 --- */
+  --ifm-breadcrumb-border-radius: 6px;
+  --ifm-breadcrumb-spacing: 0.4rem;
+
+  /* --- 分页 --- */
+  --ifm-pagination-border-radius: 8px;
+  --ifm-pagination-color-active: #7C3AED;
+
+  /* --- 全局圆角 --- */
+  --ifm-global-radius: 10px;
+  --ifm-global-shadow-md: 0 4px 12px rgba(124, 58, 237, 0.08);
+
+  /* --- Tabs --- */
+  --ifm-tabs-color-active: #7C3AED;
+  --ifm-tabs-color-active-border: #7C3AED;
+  --ifm-tabs-padding-vertical: 0.6rem;
+}
+
+/* ============================================================
+   Dark Mode — 深色主题
+   ============================================================ */
+[data-theme='dark'] {
+  --ifm-color-primary: #A78BFA;
+  --ifm-color-primary-dark: #8B5CF6;
+  --ifm-color-primary-darker: #7C3AED;
+  --ifm-color-primary-darkest: #6D28D9;
+  --ifm-color-primary-light: #C4B5FD;
+  --ifm-color-primary-lighter: #DDD6FE;
+  --ifm-color-primary-lightest: #EDE9FE;
+
+  --ifm-color-primary-contrast-background: rgba(124, 58, 237, 0.12);
+  --ifm-color-primary-contrast-foreground: #DDD6FE;
+
+  --ifm-background-color: #0A0A14;
+  --ifm-background-surface-color: #12121E;
+  --ifm-code-background: rgba(124, 58, 237, 0.12);
+
+  --ifm-navbar-background-color: rgba(10, 10, 20, 0.92);
+  --ifm-navbar-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+
+  --ifm-heading-color: #EDE9FE;
+  --ifm-hero-text-color: #FFFFFF;
+
+  --ifm-link-color: #A78BFA;
+  --ifm-link-hover-color: #C4B5FD;
+
+  --ifm-card-background-color: #1A1A2E;
+  --ifm-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(124, 58, 237, 0.10);
+
+  --ifm-table-border-color: #2A2A3E;
+  --ifm-table-stripe-background: rgba(124, 58, 237, 0.06);
+
+  --ifm-sidebar-border-color: rgba(167, 139, 250, 0.10);
+  --ifm-toc-border-color: rgba(167, 139, 250, 0.10);
+  --ifm-menu-color-active: #A78BFA;
+  --ifm-menu-color-background-active: rgba(167, 139, 250, 0.10);
+  --ifm-menu-color-background-hover: rgba(167, 139, 250, 0.05);
+
+  --docusaurus-highlighted-code-line-bg: rgba(167, 139, 250, 0.15);
+
+  --ifm-tabs-color-active: #A78BFA;
+  --ifm-tabs-color-active-border: #A78BFA;
+}
+
+
+/* ============================================================
+   自定义全局样式
+   ============================================================ */
+
+/* --- 正文基础样式 --- */
+body {
+  font-family: var(--ifm-font-family-base);
+  font-size: var(--ifm-font-size-base);
+  line-height: var(--ifm-line-height-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- 导航栏 --- */
+.navbar {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(124, 58, 237, 0.08);
+}
+
+.navbar__brand {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.navbar__link {
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.navbar__link:hover {
+  color: var(--ifm-color-primary);
+}
+
+.navbar__link--active {
+  color: var(--ifm-color-primary);
+}
+
+/* --- 导航栏搜索按钮 --- */
+.navbar__search {
+  --ifm-navbar-search-input-background: rgba(124, 58, 237, 0.05);
+  --ifm-navbar-search-input-placeholder-color: rgba(0, 0, 0, 0.4);
+}
+
+[data-theme='dark'] .navbar__search {
+  --ifm-navbar-search-input-background: rgba(167, 139, 250, 0.08);
+  --ifm-navbar-search-input-placeholder-color: rgba(255, 255, 255, 0.4);
+}
+
+/* --- 侧边栏 (TOC + 文档侧边栏) --- */
+.theme-doc-sidebar-container {
+  border-right: 1px solid var(--ifm-sidebar-border-color);
+}
+
+.menu__link {
+  font-weight: 450;
+  font-size: 0.875rem;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+}
+
+.menu__link--active {
+  font-weight: 600;
+}
+
+.menu__list-item-collapsible:hover {
+  background: transparent;
+}
+
+.table-of-contents__link {
+  font-size: 0.8rem;
+  font-weight: 450;
+  transition: color 0.15s ease;
+}
+
+.table-of-contents__link--active {
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+/* --- Hero (首页大标题区) --- */
+.hero--primary {
+  background: linear-gradient(135deg, #1E0A3C 0%, #3B1D8E 40%, #6D28D9 70%, #8B5CF6 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero--primary::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero--primary::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(196, 181, 253, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero__title {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  position: relative;
+  z-index: 1;
+}
+
+.hero__subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.85;
+  position: relative;
+  z-index: 1;
+}
+
+/* --- 文档页面标题 --- */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  letter-spacing: -0.02em;
+}
+
+.markdown h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.markdown h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--ifm-table-border-color);
+  padding-bottom: 0.5rem;
+}
+
+.markdown h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* --- 链接样式 --- */
+a {
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+a:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* --- 代码块 --- */
+code {
+  border: 1px solid rgba(124, 58, 237, 0.12);
+  padding: 0.15rem 0.4rem;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+pre {
+  border-radius: 10px;
+  border: 1px solid rgba(124, 58, 237, 0.08);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme='dark'] pre {
+  border-color: rgba(167, 139, 250, 0.12);
+}
+
+pre code {
+  border: none;
+  padding: 0;
+}
+
+/* --- 卡片样式 --- */
+.card {
+  border: 1px solid rgba(124, 58, 237, 0.06);
+  box-shadow: var(--ifm-card-shadow);
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(124, 58, 237, 0.12);
+  transform: translateY(-2px);
+  border-color: rgba(124, 58, 237, 0.15);
+}
+
+[data-theme='dark'] .card {
+  border-color: rgba(167, 139, 250, 0.08);
+}
+
+[data-theme='dark'] .card:hover {
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.18);
+  border-color: rgba(167, 139, 250, 0.2);
+}
+
+/* --- 提示框 (Admonitions) --- */
+.alert {
+  border-left-width: 4px;
+  border-radius: 10px;
+  box-shadow: var(--ifm-alert-shadow);
+}
+
+.alert--secondary {
+  --ifm-alert-background-color: var(--ifm-color-secondary);
+  --ifm-alert-border-color: var(--ifm-color-secondary-darker);
+}
+
+/* --- 按钮 --- */
+.button {
+  transition: all 0.2s ease;
+  letter-spacing: -0.01em;
+}
+
+.button--primary {
+  box-shadow: 0 1px 3px rgba(124, 58, 237, 0.2);
+}
+
+.button--primary:hover {
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+  transform: translateY(-1px);
+}
+
+.button--secondary {
+  background: rgba(124, 58, 237, 0.06);
+  border-color: rgba(124, 58, 237, 0.15);
+  color: var(--ifm-color-primary);
+}
+
+.button--secondary:hover {
+  background: rgba(124, 58, 237, 0.1);
+  border-color: rgba(124, 58, 237, 0.25);
+}
+
+[data-theme='dark'] .button--secondary {
+  background: rgba(167, 139, 250, 0.08);
+  border-color: rgba(167, 139, 250, 0.15);
+  color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .button--secondary:hover {
+  background: rgba(167, 139, 250, 0.14);
+  border-color: rgba(167, 139, 250, 0.25);
+}
+
+/* --- 表格 --- */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ifm-table-border-color);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+table thead {
+  background: var(--ifm-table-stripe-background);
+}
+
+table th {
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-bottom: 2px solid var(--ifm-table-border-color);
+}
+
+table td {
+  font-size: 0.9rem;
+}
+
+table tr {
+  transition: background 0.15s ease;
+}
+
+table tr:hover {
+  background: var(--ifm-table-stripe-background);
+}
+
+/* --- 分页 (文档底部的上一页/下一页) --- */
+.pagination-nav__link {
+  border: 1px solid var(--ifm-table-border-color);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--ifm-color-primary);
+  background: rgba(124, 58, 237, 0.04);
+}
+
+.pagination-nav__sublabel {
+  font-size: 0.8rem;
+}
+
+.pagination-nav__label {
+  font-weight: 600;
+}
+
+/* --- 面包屑 --- */
+.breadcrumbs__link {
+  font-size: 0.85rem;
+  transition: all 0.15s ease;
+}
+
+.breadcrumbs__item--active .breadcrumbs__link {
+  background: rgba(124, 58, 237, 0.08);
+  color: var(--ifm-color-primary);
+}
+
+/* --- 标签 (Tabs) --- */
+.tabs {
+  border-bottom: 1px solid var(--ifm-table-border-color);
+}
+
+.tabs__item {
+  border-radius: 8px 8px 0 0;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.15s ease;
+}
+
+.tabs__item--active {
+  font-weight: 600;
+}
+
+/* --- 文档底部(编辑此页) --- */
+.theme-doc-footer .theme-last-updated {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* --- 页脚 --- */
+.footer--dark {
+  --ifm-footer-background-color: #0F0A1A;
+}
+
+.footer__link-item {
+  font-size: 0.875rem;
+  transition: color 0.15s ease;
+}
+
+.footer__link-item:hover {
+  color: var(--ifm-footer-link-hover-color);
+}
+
+.footer__title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* --- 滚动条美化 --- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.35);
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.2);
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.35);
+}
+
+/* --- 图片居中并添加柔和阴影 --- */
+.markdown img {
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(124, 58, 237, 0.06);
+  max-width: 100%;
+  height: auto;
+}
+
+[data-theme='dark'] .markdown img {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  border-color: rgba(167, 139, 250, 0.08);
+}
+
+/* --- 选中文字颜色 --- */
+::selection {
+  background: rgba(124, 58, 237, 0.2);
+  color: inherit;
+}
+
+[data-theme='dark'] ::selection {
+  background: rgba(167, 139, 250, 0.3);
+}
+
+/* --- 页面过渡 --- */
+main {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- 深色模式切换按钮 --- */
+.navbar__toggle {
+  color: var(--ifm-color-primary);
+}
+
+/* --- 文档品目录 (右侧 TOC) --- */
+.theme-doc-toc-desktop {
+  border-left: 1px solid var(--ifm-toc-border-color);
+  padding-left: 1rem;
+}
